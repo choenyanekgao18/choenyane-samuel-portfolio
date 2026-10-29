@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Aureole Barber Co. case study by Choenyane Samuel: a responsive barbershop website and appointment-booking experience built with JavaScript and Supabase." />
+    <title>Aureole Barber Co. Case Study | Choenyane Samuel</title>
+    <link rel="icon" type="image/png" href="../assets/CS_Icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../styleSam-revamp.css" />
+    <link rel="stylesheet" href="aureole.css" />
+</head>
+<body class="case-study-page case-study-page--aureole">
+    <header class="case-header">
+        <div class="shell case-header__inner">
+            <a class="case-brand" href="../SamChoenyane.html#work">Home</a>
+            <nav class="case-nav" aria-label="Case page contact"><a href="../SamChoenyane.html#contact">Contact Me</a></nav>
+        </div>
+    </header>
+    <main>
+        <section class="case-hero">
+            <div class="shell case-hero__grid">
+                <div class="case-hero__copy">
+                    <span class="case-status">Full-stack assessment project</span>
+                    <h1>Aureole <span>Barber Co.</span></h1>
+                    <p class="aureole-motto">Walk in. Leave with <em>aura.</em></p>
+                    <p>A responsive website and appointment-booking experience for a fictional neighbourhood barbershop in Parkhurst, Johannesburg.</p>
+                    <div class="case-actions">
+                        <a class="button button--dark" href="https://choenyanekgao18.github.io/aureole-barber-co/index.html" target="_blank" rel="noopener noreferrer">Visit Website</a>
+                        <a class="button button--ghost" href="../SamChoenyane.html#work">Back to Projects</a>
+                    </div>
+                    <div class="case-hero-tags" aria-label="Tools used">
+                        <span>HTML / CSS</span><span>JavaScript</span><span>Supabase</span><span>PostgreSQL</span>
+                    </div>
+                </div>
+                <div class="case-hero__media case-hero__media--aureole">
+                    <img class="aureole-hero-shot" src="../assets/aureole/Screenshot%202026-10-29%20202730.png" alt="Aureole Barber Co. black and brass homepage" />
+                    <img class="aureole-hero-shot aureole-hero-shot--float" src="../assets/aureole/Manage%20Bookings.png" alt="Aureole Barber Co. manage booking page" />
+                </div>
+            </div>
+        </section>
+        <section class="case-section case-section--overview section-light">
+            <div class="shell case-section__grid">
+                <div class="case-section__heading">
+                    <p class="eyebrow">Project overview</p>
+                    <h2>From finding a service to booking a chair.</h2>
+                </div>
+                <div class="case-section__body">
+                    <p class="large-copy">Designed and built a branded service and barber experience with appointment selection, booking lookup, cancellation, and calendar exports.</p>
+                    <p>The visual identity combines ink, bone, brass, and deep green with Playfair Display headings and Inter body text. Customers can explore eight grooming services, choose a barber, and request a first-visit discount. Home visits are requested separately by email.</p>
+                    <div class="case-facts">
+                        <article><span>Project type</span><strong>Website &amp; Booking System</strong></article>
+                        <article><span>Context</span><strong>Fictional Johannesburg Barbershop</strong></article>
+                        <article><span>Focus</span><strong>Brand, UX &amp; Booking Logic</strong></article>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="case-section section-light">
+            <div class="shell case-two-column">
+                <article class="case-panel">
+                    <span>Frontend</span><h2>A clear customer journey.</h2>
+                    <p>Built with HTML, CSS, and vanilla JavaScript, with no build step. Shared navigation, service browsing, barber selection, and booking forms connect the experience. Google Calendar links and locally generated .ics files let customers add appointments to their calendars.</p>
+                </article>
+                <article class="case-panel">
+                    <span>Backend</span><h2>Booking rules on the server.</h2>
+                    <p>The project implements a Supabase Edge Function and PostgreSQL functions for service duration, pricing, availability, and protection against overlapping appointments. Request validation, rate limits, and Cloudflare Turnstile help prevent automated abuse.</p>
+                </article>
+            </div>
+        </section>
+        <section class="case-section section-dark" id="screenshots">
+            <div class="shell">
+                <div class="case-section__heading case-section__heading--wide">
+                    <p class="eyebrow">Project screenshots</p><h2>The brand and booking experience.</h2>
+                </div>
+                <div class="case-dashboard-grid">
+                    <article class="case-dashboard-card">
+                        <div class="dashboard-shot">
+                            <a href="../assets/aureole/Screenshot%202026-10-29%20202730.png" target="_blank" rel="noopener" aria-label="Open brand and homepage screenshot at full size">
+                                <img src="../assets/aureole/Screenshot%202026-10-29%20202730.png" alt="Aureole Barber Co. brand and homepage" loading="lazy" />
+                            </a>
+                        </div>
+                        <div><h3>Brand and homepage</h3><p>A bold introduction to the shop, with clear paths to explore services or book a chair.</p></div>
+                    </article>
+                    <article class="case-dashboard-card">
+                        <div class="dashboard-shot">
+                            <a href="../assets/aureole/Screenshot%202026-10-29%20202759.png" target="_blank" rel="noopener" aria-label="Open service menu screenshot at full size">
+                                <img src="../assets/aureole/Screenshot%202026-10-29%20202759.png" alt="Aureole Barber Co. service menu" loading="lazy" />
+                            </a>
+                        </div>
+                        <div><h3>Service menu</h3><p>A visual grooming menu with categories for haircuts, beard care, and the full ritual.</p></div>
+                    </article>
+                    <article class="case-dashboard-card">
+                        <div class="dashboard-shot">
+                            <a href="../assets/aureole/Screenshot%202026-10-29%20202900.png" target="_blank" rel="noopener" aria-label="Open meet the barbers screenshot at full size">
+                                <img src="../assets/aureole/Screenshot%202026-10-29%20202900.png" alt="Aureole Barber Co. meet the barbers" loading="lazy" />
+                            </a>
+                        </div>
+                        <div><h3>Meet the barbers</h3><p>Barber profiles help customers choose a preferred barber before booking.</p></div>
+                    </article>
+                    <article class="case-dashboard-card">
+                        <div class="dashboard-shot">
+                            <a href="../assets/aureole/Screenshot%202026-10-29%20202953.png" target="_blank" rel="noopener" aria-label="Open service and barber selection screenshot at full size">
+                                <img src="../assets/aureole/Screenshot%202026-10-29%20202953.png" alt="Aureole Barber Co. service and barber selection" loading="lazy" />
+                            </a>
+                        </div>
+                        <div><h3>Service and barber selection</h3><p>Customers choose a service, review its duration, and select a barber or any available barber.</p></div>
+                    </article>
+                    <article class="case-dashboard-card">
+                        <div class="dashboard-shot">
+                            <a href="../assets/aureole/Screenshot%202026-10-29%20203014.png" target="_blank" rel="noopener" aria-label="Open appointment details screenshot at full size">
+                                <img src="../assets/aureole/Screenshot%202026-10-29%20203014.png" alt="Aureole Barber Co. appointment details" loading="lazy" />
+                            </a>
+                        </div>
+                        <div><h3>Appointment details</h3><p>The booking form brings together available times, contact details, first-visit discounts, and the service total.</p></div>
+                    </article>
+                    <article class="case-dashboard-card">
+                        <div class="dashboard-shot">
+                            <a href="../assets/aureole/Manage%20Bookings.png" target="_blank" rel="noopener" aria-label="Open manage booking screenshot at full size">
+                                <img src="../assets/aureole/Manage%20Bookings.png" alt="Aureole Barber Co. manage booking page with reference and email or email and phone lookup options" loading="lazy" />
+                            </a>
+                        </div>
+                        <div><h3>Manage booking</h3><p>Customers can find or cancel a booking using their reference and email, or look it up with their email and phone number if they have forgotten the reference. Home-visit requests are handled separately by email.</p></div>
+                    </article>
+                    <article class="case-dashboard-card">
+                        <div class="dashboard-shot">
+                            <a href="../assets/aureole/Screenshot%202026-10-29%20202701.png" target="_blank" rel="noopener" aria-label="Open first-visit offer screenshot at full size">
+                                <img src="../assets/aureole/Screenshot%202026-10-29%20202701.png" alt="Aureole Barber Co. first-visit offer" loading="lazy" />
+                            </a>
+                        </div>
+                        <div><h3>First-visit offer</h3><p>A branded offer introduces the first-visit discount and guides visitors toward booking.</p></div>
+                    </article>
+                    <article class="case-dashboard-card">
+                        <div class="dashboard-shot">
+                            <a href="../assets/aureole/Screenshot%202026-10-29%20202829.png" target="_blank" rel="noopener" aria-label="Open home visits screenshot at full size">
+                                <img src="../assets/aureole/Screenshot%202026-10-29%20202829.png" alt="Aureole Barber Co. home visits" loading="lazy" />
+                            </a>
+                        </div>
+                        <div><h3>Home visits</h3><p>A separate home-visit request flow explains travel costs and email confirmation.</p></div>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section class="case-section section-light">
+            <div class="shell case-two-column">
+                <article class="case-panel">
+                    <span>Live project</span><h2>Deployed and ready to explore.</h2>
+                    <p>Aureole Barber Co. is deployed as a live website, bringing its original brand, service menu, barber profiles, and booking interface together in one experience. Visit the website to explore the project.</p>
+                </article>
+                <article class="case-panel">
+                    <span>Project scope</span><h2>Focused on appointment management.</h2>
+                    <p>The project covers booking, lookup, cancellation, and calendar exports. Payments are made at the shop. Online payment processing, automatic email or SMS confirmations, and a staff dashboard are outside the implemented scope.</p>
+                </article>
+            </div>
+        </section>
+        <section class="case-section section-dark">
+            <div class="shell case-closing">
+                <p class="eyebrow">A little more aura</p><h2>A distinct brand.<br />A practical experience.</h2>
+                <div class="case-actions"><a class="button button--light" href="../SamChoenyane.html#work">Back to Projects</a></div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
+

@@ -1221,6 +1221,10 @@ button:hover .roll-text span:last-child {
     background: linear-gradient(135deg, rgba(37, 94, 216, 0.32), transparent 56%), #171715;
 }
 
+.project-card[hidden] {
+    display: none;
+}
+
 .project-visual--hambasmart {
     place-items: center;
     align-content: center;
@@ -1463,6 +1467,106 @@ button:hover .roll-text span:last-child {
     color: var(--oxide);
     background: linear-gradient(135deg, rgba(198, 164, 90, 0.38), transparent 58%), #fffaf2;
     border-bottom-color: rgba(17, 17, 15, 0.14);
+}
+
+.project-visual--aureole {
+    place-items: center;
+    align-content: center;
+    min-height: 310px;
+    background: linear-gradient(145deg, #142c25, #1c201b 60%, #41351b);
+}
+
+.project-visual--aureole::before {
+    border-color: rgba(198, 161, 73, 0.35);
+}
+
+.aureole-slideshow {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    aspect-ratio: 2.17 / 1;
+    overflow: hidden;
+    border: 1px solid rgba(198, 161, 73, 0.5);
+    border-radius: 12px;
+    background: #141414;
+    box-shadow: 0 22px 54px rgba(0, 0, 0, 0.3);
+}
+
+.aureole-slide {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    opacity: 0;
+    animation: aureole-showcase 12s steps(1, end) infinite;
+    animation-delay: calc(var(--slide) * 4s);
+}
+
+.js .project-card--aureole:not(.is-visible) .aureole-slide,
+.project-card--aureole:hover .aureole-slide,
+.project-card--aureole:focus-within .aureole-slide {
+    animation-play-state: paused;
+}
+
+@keyframes aureole-showcase {
+    0% { opacity: 1; }
+    33.333333%, 100% { opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .aureole-slide { animation: none; }
+    .aureole-slide:first-child { opacity: 1; }
+}
+
+.case-hero__media.case-hero__media--aureole {
+    min-height: 0;
+    width: 100%;
+    aspect-ratio: 1.25;
+    align-self: center;
+}
+
+.aureole-hero-shot {
+    position: absolute;
+    top: 20px;
+    right: 0;
+    width: 94%;
+    height: auto;
+    border: 1px solid rgba(198, 161, 73, 0.5);
+    border-radius: 16px;
+    box-shadow: 0 30px 90px rgba(20, 44, 37, 0.22);
+    transition: transform 360ms ease, box-shadow 360ms ease;
+}
+
+.aureole-hero-shot--float {
+    top: auto;
+    right: auto;
+    bottom: 24px;
+    left: 2%;
+    width: 76%;
+    transform: rotate(-3deg);
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    .case-hero__media--aureole:hover .aureole-hero-shot:not(.aureole-hero-shot--float) {
+        transform: translateY(-12px) rotate(1deg) scale(1.02);
+        box-shadow: 0 38px 100px rgba(20, 44, 37, 0.28);
+    }
+
+    .case-hero__media--aureole:hover .aureole-hero-shot--float {
+        transform: translate(-14px, -18px) rotate(-1deg) scale(1.035);
+        box-shadow: 0 34px 90px rgba(20, 44, 37, 0.32);
+    }
+}
+
+.aureole-card-shot {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    height: auto;
+    border: 1px solid rgba(198, 161, 73, 0.5);
+    border-radius: 12px;
+    box-shadow: 0 22px 54px rgba(0, 0, 0, 0.3);
 }
 
 .project-visual--churn {

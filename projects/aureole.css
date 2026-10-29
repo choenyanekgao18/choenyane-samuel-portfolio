@@ -1,0 +1,149 @@
+/* Aureole accents layered over the shared portfolio layout and typography. */
+.case-study-page--aureole {
+    --aureole-green: #183d32;
+    --aureole-brass: #c6a149;
+    --aureole-brass-dark: #796020;
+}
+
+.case-study-page--aureole .case-hero {
+    background:
+        radial-gradient(ellipse at 90% 30%, rgba(198, 161, 73, 0.18), transparent 45%),
+        radial-gradient(ellipse at 65% 95%, rgba(24, 61, 50, 0.1), transparent 42%),
+        var(--paper);
+    border-bottom: 1px solid rgba(121, 96, 32, 0.22);
+}
+
+.case-study-page--aureole .case-hero h1 span {
+    display: block;
+    color: var(--aureole-green);
+}
+
+.case-study-page--aureole .case-hero__copy .aureole-motto {
+    margin: 24px 0 0;
+    color: var(--ink);
+    font-family: var(--font-display);
+    font-size: clamp(1.3rem, 2.4vw, 1.9rem);
+    font-weight: 600;
+    line-height: 1.3;
+}
+
+.case-study-page--aureole .aureole-motto em {
+    color: var(--aureole-brass-dark);
+}
+
+.case-study-page--aureole .case-status {
+    border-color: rgba(121, 96, 32, 0.3);
+    background: rgba(198, 161, 73, 0.1);
+    color: var(--aureole-green);
+    gap: 9px;
+}
+
+.case-study-page--aureole .case-status::before {
+    content: "";
+    flex: 0 0 8px;
+    height: 8px;
+    border: 2px solid var(--aureole-brass-dark);
+    border-radius: 50%;
+}
+
+.case-study-page--aureole .case-hero__media--aureole {
+    isolation: isolate;
+}
+
+.case-study-page--aureole .case-hero__media--aureole::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: -8% -5% 5%;
+    border: 1px solid rgba(121, 96, 32, 0.3);
+    border-radius: 50%;
+    background: radial-gradient(ellipse, rgba(198, 161, 73, 0.15), transparent 68%);
+    box-shadow: 0 0 0 24px rgba(198, 161, 73, 0.04), 0 0 0 48px rgba(198, 161, 73, 0.025);
+    pointer-events: none;
+}
+
+.case-study-page--aureole .button--dark {
+    background: var(--aureole-green);
+    border-color: var(--aureole-green);
+    color: var(--paper);
+}
+
+.case-study-page--aureole .button--dark:hover {
+    background: #244e40;
+}
+
+.case-study-page--aureole a:focus-visible {
+    outline: 3px solid var(--aureole-brass);
+    outline-offset: 5px;
+}
+
+.case-study-page--aureole .case-hero-tags span {
+    border-color: rgba(24, 61, 50, 0.18);
+    color: var(--aureole-green);
+}
+
+.case-study-page--aureole .section-light .eyebrow,
+.case-study-page--aureole .case-panel > span,
+.case-study-page--aureole .case-facts span {
+    color: var(--aureole-brass-dark);
+}
+
+.case-study-page--aureole .case-panel {
+    border-top: 3px solid var(--aureole-brass);
+    background: linear-gradient(145deg, rgba(255, 255, 255, 0.6), rgba(198, 161, 73, 0.06));
+}
+
+.case-study-page--aureole .case-facts article {
+    border-color: rgba(121, 96, 32, 0.23);
+}
+
+.case-study-page--aureole .section-dark {
+    background: radial-gradient(ellipse at 100% 0%, #204438, transparent 60%), #101d18;
+}
+
+.case-study-page--aureole .section-dark .eyebrow {
+    color: #d7b766;
+}
+
+.case-study-page--aureole .case-dashboard-grid {
+    counter-reset: aureole-screen;
+}
+
+.case-study-page--aureole .case-dashboard-card {
+    counter-increment: aureole-screen;
+    border-color: rgba(198, 161, 73, 0.25);
+    background: rgba(245, 239, 229, 0.035);
+}
+
+.case-study-page--aureole .case-dashboard-card > div:last-child::before {
+    content: counter(aureole-screen, decimal-leading-zero) " / THE EXPERIENCE";
+    color: #d7b766;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+}
+
+.case-study-page--aureole .dashboard-shot,
+.case-study-page--aureole .dashboard-shot img {
+    background: #131713;
+}
+
+.case-study-page--aureole .dashboard-shot {
+    border-color: rgba(198, 161, 73, 0.3);
+}
+
+.case-study-page--aureole .case-closing {
+    padding-top: 24px;
+    border-top: 1px solid rgba(198, 161, 73, 0.4);
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    .case-study-page--aureole .dashboard-shot {
+        transition: transform 300ms ease, border-color 300ms ease;
+    }
+
+    .case-study-page--aureole .dashboard-shot:hover {
+        transform: translateY(-5px);
+        border-color: var(--aureole-brass);
+    }
+}
