@@ -3959,3 +3959,24 @@ button.project-action {
         opacity: 1;
     }
 }
+
+.bk-experience-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 20px;
+    padding-block: 6px;
+    font-weight: 800;
+    font-size: 0.94rem;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.timeline-item__content .bk-experience-link span {
+    color: inherit;
+    font-size: 1.1rem;
+}
+
+.project-card--bekastok .project-action {
+    min-height: 40px;
+}

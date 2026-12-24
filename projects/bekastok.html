@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-ZA">
 
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description"
-        content="BekaStok case study by Choenyane Samuel: an offline-first stock, sales, credit, and cash-tracking mobile app for small businesses." />
+        content="See how Choenyane Samuel built BekaStok for small shops. Download the offline Android demo, scan sample barcodes and try a sale." />
     <meta name="author" content="Choenyane Samuel" />
     <title>BekaStok Case Study | Choenyane Samuel</title>
 
@@ -19,12 +19,13 @@
 
     <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
     <link rel="stylesheet" href="../styleSam-revamp.css" />
+    <link rel="stylesheet" href="bekastok.css" />
 </head>
 
 <body class="case-study-page case-study-page--bekastok">
     <header class="case-header">
         <div class="shell case-header__inner">
-            <a class="case-brand" href="../SamChoenyane.html#work">Home</a>
+            <a class="case-brand" href="../SamChoenyane.html#work">Projects</a>
             <nav class="case-nav" aria-label="Case page contact">
                 <a href="../SamChoenyane.html#contact">
                     <i data-lucide="send"></i>
@@ -38,125 +39,145 @@
         <section class="case-hero">
             <div class="shell case-hero__grid">
                 <div class="case-hero__copy">
+                    <span class="case-status">Android &nbsp; / &nbsp; Pilot in one local shop</span>
                     <h1>BekaStok</h1>
                     <p>
-                        An offline-first stock, sales, credit, and cash-tracking mobile app for small and informal
-                        businesses. The project is currently being pilot-tested with a local shop to evaluate usability,
-                        daily workflows, and practical business fit.
+                        I built BekaStok for small South African shops. A cashier can scan a product,
+                        complete a sale and update stock on one phone, even when the network drops.
                     </p>
                     <div class="case-actions">
-                        <a class="button button--dark" href="https://youtu.be/jPM62wEk1XE" target="_blank" rel="noopener">
-                            <i data-lucide="play"></i>
-                            <span class="roll-text"><span>Watch Demo</span><span aria-hidden="true">Watch Demo</span></span>
+                        <a class="button bk-download" href="../assets/Bekastok/BekaStok-Demo.apk" download="BekaStok-Demo.apk">
+                            <i data-lucide="download" aria-hidden="true"></i>Download demo APK
                         </a>
-                        <a class="button button--ghost" href="../SamChoenyane.html#work">
-                            <i data-lucide="arrow-left"></i>
-                            <span class="roll-text"><span>Back to Projects</span><span aria-hidden="true">Back to Projects</span></span>
+                        <a class="button button--ghost" href="https://youtu.be/jPM62wEk1XE" target="_blank" rel="noopener">
+                            <i data-lucide="play" aria-hidden="true"></i>Watch demo
                         </a>
                     </div>
+                    <div class="bk-meta">
+                        Android 7.0+ &middot; 78.7 MB &middot; Offline sample shop
+                        <a href="#android-demo">Try the sample barcodes ↓</a>
+                    </div>
                 </div>
-
-                <div class="case-hero__media case-hero__media--bekastok" aria-label="BekaStok visual preview">
+                <div class="case-hero__media case-hero__media--bekastok">
                     <img class="case-hero__brand" src="../assets/Bekastok/BekaStok%20-%20marketing.png"
-                        alt="BekaStok marketing artwork" />
+                        alt="BekaStok. Track your stock. Know your shop." />
                     <img class="case-hero__phone" src="../assets/Bekastok/Dashboard_Part1.jpeg"
                         alt="BekaStok owner dashboard preview" />
                 </div>
             </div>
         </section>
 
-        <section class="case-section case-section--overview section-light">
+        <section class="case-section section-light case-section--overview">
             <div class="shell case-section__grid">
                 <div class="case-section__heading">
-                    <p class="eyebrow">Project overview</p>
-                    <h2><span>Built around</span><span>daily shop</span><span>operations.</span></h2>
+                    <p class="eyebrow">The problem</p>
+                    <h2>When the till and the shelf disagree.</h2>
                 </div>
                 <div class="case-section__body">
-                    <p class="large-copy">
-                        BekaStok helps a small business owner record and understand the daily movement of stock, sales,
-                        customer credit, and cash. The app is designed for practical use in environments where internet
-                        access may not always be reliable.
+                    <p class="large-copy">A customer takes a loaf of bread. The cashier taps soap. The sale goes through, but now two stock counts are wrong.</p>
+                    <p>
+                        The owner sees one more loaf and one fewer bar of soap than the shop actually has.
+                        If the prices differ, the customer may also pay the wrong amount. A cash count alone
+                        might never reveal which product left the shelf.
                     </p>
-                    <div class="case-facts">
-                        <article>
-                            <span>Project Type</span>
-                            <strong>Mobile App / Business System</strong>
-                        </article>
-                        <article>
-                            <span>Focus</span>
-                            <strong>Stock, sales, credit, and cash tracking</strong>
-                        </article>
-                        <article>
-                            <span>Status</span>
-                            <strong>Pilot testing with a local shop</strong>
-                        </article>
-                    </div>
+                    <p>
+                        Paper credit books and separate till records make it even harder to trace the mistake.
+                        I wanted a single record of what left the shop, how the customer paid and what the
+                        owner needs to reorder.
+                    </p>
                 </div>
             </div>
         </section>
 
-        <section class="case-section case-section--scenario section-accent" id="real-world-scenario">
-            <div class="shell case-section__grid">
-                <div class="case-section__heading">
-                    <p class="eyebrow">Real-world scenario</p>
-                    <h2><span>Why</span><span>Beka</span><span></span>Stok</span><span>exists.</span></h2>
+        <section class="case-section section-dark bk-solution" id="real-world-scenario">
+            <div class="shell">
+                <div class="case-section__heading case-section__heading--wide">
+                    <p class="eyebrow">The solution</p>
+                    <h2>From barcode to basket.</h2>
                 </div>
-                <div class="case-section__body">
-                    <p class="large-copy">
-                        Imagine a small shop owner serving customers while also trying to manage stock, cash, sales, and
-                        customer credit. A customer asks for a product they usually buy, but the owner only realises at
-                        that moment that it is out of stock. It was sold earlier, but no one recorded the last sale or
-                        marked it for restock.
-                    </p>
-                    <p>
-                        One missed product may seem small, but repeated stockouts can damage customer trust. At the same
-                        time, credit may be written in a notebook, cash may be counted manually, and sales may be
-                        remembered later instead of recorded clearly.
-                    </p>
-                    <p>
-                        BekaStok was created for this problem: helping small and informal businesses track stock, sales,
-                        credit, and cash before small mistakes become daily losses.
-                    </p>
+                <div class="bk-steps">
+                    <article>
+                        <span>01 / Set up</span>
+                        <h3>Link the item</h3>
+                        <p>The owner scans a barcode when adding or editing a product. Each code identifies one product and pack size. Scanning it during a delivery brings up the item and its buying cost.</p>
+                    </article>
+                    <article>
+                        <span>02 / Sell</span>
+                        <h3>Check the match</h3>
+                        <p>The camera reads the code and shows the name, price and quantity. Unknown or conflicting codes stay out of the basket. Holding one label in view won’t keep adding units.</p>
+                    </article>
+                    <article>
+                        <span>03 / Reconcile</span>
+                        <h3>Update the shop</h3>
+                        <p>Completing the sale deducts stock and records the payment or customer balance. At closing time, the owner can compare the cash counted with the amount expected.</p>
+                    </article>
+                </div>
+                <p class="bk-note"><strong>What scanning can verify.</strong> Owners can require staff to scan each barcoded unit and review manual entries in the audit log. Loose goods can still be sold by name. The scan identifies a label, so the cashier still needs to check the item handed over.</p>
+            </div>
+        </section>
+
+        <section id="android-demo" class="case-section bk-demo" aria-labelledby="bk-try">
+            <div class="shell bk-demo-layout">
+                <div class="case-section__heading">
+                    <p class="eyebrow">Hands-on demo</p>
+                    <h2 id="bk-try">Ring up a R30 sale.</h2>
+                    <p>Install the Android demo, choose <strong>Open sample shop</strong> and open <strong>Sell</strong>. Tap the barcode icon and scan these labels from a second screen, one at a time.</p>
+                    <p>On one phone? Select both items by name. Complete a cash sale for R30.00, then check Products. Bread drops from 10 to 9 and soap from 8 to 7.</p>
+                    <div class="case-actions">
+                        <a class="button bk-download" href="../assets/Bekastok/BekaStok-Demo.apk" download="BekaStok-Demo.apk">
+                            <i data-lucide="download" aria-hidden="true"></i>Download demo APK
+                        </a>
+                    </div>
+                    <div class="bk-meta">Android 7.0+ &middot; 78.7 MB &middot; No account required</div>
+                    <details>
+                        <summary>Installation and privacy</summary>
+                        <p>This signed demo installs separately from the pilot app. Android may ask for permission to install from your browser. The camera is optional. You can also <a href="https://youtu.be/jPM62wEk1XE" target="_blank" rel="noopener">watch the video</a>.</p>
+                        <p>Use fictional details only. The demo has no cloud connection and the sample shop resets when the app process ends.</p>
+                        <small>APK SHA-256</small><code>ed2a018f1a9d9c0fcbb6efcee9b26e677fa28e983e6b1a7c1346142fc8d6e4ce</code>
+                    </details>
+                </div>
+                <div class="bk-receipt">
+                    <div class="bk-total"><strong>Corner Shop</strong><span>Sample basket</span></div>
+                    <figure>
+                        <figcaption>White bread · 700 g <strong>R18.00</strong></figcaption>
+                        <img src="../assets/Bekastok/bread.svg" width="285" height="90" alt="Sample barcode for white bread" />
+                        <span>2000000000015</span>
+                    </figure>
+                    <figure>
+                        <figcaption>Bar soap · 100 g <strong>R12.00</strong></figcaption>
+                        <img src="../assets/Bekastok/soap.svg" width="285" height="90" alt="Sample barcode for bar soap" />
+                        <span>2000000000022</span>
+                    </figure>
+                    <div class="bk-total"><strong>Total</strong><strong>R30.00</strong></div>
                 </div>
             </div>
         </section>
 
         <section class="case-section section-light">
-            <div class="shell case-two-column">
-                <article class="case-panel">
-                    <span>Problem</span>
-                    <h2>MANUAL RECORDS HIDE WHAT IS REALLY HAPPENING.</h2>
-                    <p>
-                        When stock, sales, credit, and cash are tracked manually, it becomes easier to miss low stock,
-                        forget customer credit, lose sight of daily cash movement, or make decisions without clear data.
-                    </p>
-                </article>
-                <article class="case-panel">
-                    <span>Solution</span>
-                    <h2>A simple offline-first system for daily records.</h2>
-                    <p>
-                        BekaStok gives shop owners one place to record stock, sales, customer credit, and cash movement. 
-                        It is designed to work offline first, so daily records can still be captured even when internet access is unreliable.
-                    </p>
-                </article>
+            <div class="shell case-section__grid">
+                <div class="case-section__heading">
+                    <p class="eyebrow">My role</p>
+                    <h2>Founder &amp; Software Developer</h2>
+                </div>
+                <div class="case-section__body">
+                    <p class="large-copy">The first shop I tested with stopped using the app. Receiving stock, managing products and cashing up were confusing.</p>
+                    <p>I simplified the product form, separated receiving stock from creating a product and added step-by-step help. I also made syncing automatic so the owner could stop checking a separate screen after every connection drop.</p>
+                    <p>I’m now testing the revised workflows with one local shop. I’m looking for where staff hesitate, which steps need explanation and whether they can finish a shift independently. I plan to test with more shops after this pilot.</p>
+                </div>
             </div>
         </section>
 
         <section class="case-section section-dark">
-            <div class="shell case-section__grid">
-                <div class="case-section__heading">
-                    <p class="eyebrow">Key features</p>
-                    <h2>What the app supports.</h2>
+            <div class="shell">
+                <div class="case-section__heading case-section__heading--wide">
+                    <p class="eyebrow">Beyond checkout</p>
+                    <h2>Running the shop.</h2>
                 </div>
-                <div class="case-feature-grid">
-                    <article><i data-lucide="store"></i><small>01</small><span>Business Profile Setup</span></article>
-                    <article><i data-lucide="database"></i><small>02</small><span>Offline-First Access</span></article>
-                    <article><i data-lucide="boxes"></i><small>03</small><span>Stock Tracking</span></article>
-                    <article><i data-lucide="receipt"></i><small>04</small><span>Sales Recording</span></article>
-                    <article><i data-lucide="users"></i><small>05</small><span>Customer Credit</span></article>
-                    <article><i data-lucide="wallet"></i><small>06</small><span>Cash Movement</span></article>
-                    <article><i data-lucide="layout-dashboard"></i><small>07</small><span>Dashboard Summaries</span></article>
-                    <article><i data-lucide="refresh-cw"></i><small>08</small><span>Restock Support</span></article>
+                <div class="case-feature-grid bk-features">
+                    <article><i data-lucide="boxes"></i><h3>Stock &amp; restocking</h3><p>Receive deliveries, check low stock, track expiry dates and prepare a restock list.</p></article>
+                    <article><i data-lucide="book-open"></i><h3>Customer credit</h3><p>Record credit sales, take payments and check each customer’s outstanding balance.</p></article>
+                    <article><i data-lucide="calculator"></i><h3>Cash &amp; reports</h3><p>Record expenses, close the shift and review daily sales and cash differences.</p></article>
+                    <article><i data-lucide="users"></i><h3>Staff access</h3><p>Set permissions for each employee and review who made changes to the shop.</p></article>
                 </div>
             </div>
         </section>
@@ -164,43 +185,18 @@
         <section class="case-section case-section--stack section-light">
             <div class="shell case-section__grid">
                 <div class="case-section__heading">
-                    <p class="eyebrow">Tech stack</p>
-                    <h2><span>How</span><span>BekaStok</span><span>was built.</span></h2>
+                    <p class="eyebrow">Engineering</p>
+                    <h2>Offline at the till.</h2>
                 </div>
                 <div class="case-stack-layout">
                     <p class="case-stack-intro">
-                        BekaStok was built as an offline-first mobile app using Flutter, SQLite, and Supabase to support
-                        small shop workflows even when internet access is unreliable.
+                        A customer should be able to pay while the network is down. The pilot app saves each sale locally and queues changes for the next connection.
                     </p>
                     <div class="case-stack-cards">
-                        <article>
-                            <small>01 Mobile App</small>
-                            <h3>Flutter + Dart</h3>
-                            <p>Built the mobile interface, screen flow, navigation, and app logic.</p>
-                        </article>
-                        <article>
-                            <small>02 Offline Storage</small>
-                            <h3>SQLite</h3>
-                            <p>Stores shop activity locally so the app can work when internet access is unavailable.</p>
-                        </article>
-                        <article>
-                            <small>03 Cloud Support</small>
-                            <h3>Supabase</h3>
-                            <p>Supports authentication, cloud storage, and planned syncing when internet access is available.</p>
-                        </article>
-                        <article>
-                            <small>04 Development Workflow</small>
-                            <h3>GitHub + VS Code</h3>
-                            <p>Used for code management, version control, and app development.</p>
-                        </article>
-                    </div>
-                    <div class="case-stack">
-                        <span>Flutter</span>
-                        <span>Dart</span>
-                        <span>SQLite</span>
-                        <span>Supabase</span>
-                        <span>GitHub</span>
-                        <span>VS Code</span>
+                        <article><small>01 / Android</small><h3>Flutter &amp; Dart</h3><p>I built the checkout, stock and cash-up screens and integrated on-device barcode recognition.</p></article>
+                        <article><small>02 / Local data</small><h3>SQLite</h3><p>Sales and stock updates are saved together. An interrupted upload can be retried without counting the sale twice.</p></article>
+                        <article><small>03 / Connected shops</small><h3>Firebase</h3><p>Firebase Authentication verifies owners and handles password recovery. Cloud Firestore syncs records while the verified owner is signed in and online.</p></article>
+                        <article><small>04 / Verification</small><h3>Testing</h3><p>Flutter tests cover repeated scans, stock limits and offline sales. I also check that each shop can access only its own records.</p></article>
                     </div>
                 </div>
             </div>
@@ -209,123 +205,53 @@
         <section class="case-section section-light" id="screenshots">
             <div class="shell">
                 <div class="case-section__heading case-section__heading--wide">
-                    <p class="eyebrow">Screenshots / Demo</p>
-                    <h2>Product screens from the current build.</h2>
-                </div>
-                <div class="case-demo-cta">
-                    <div>
-                        <span>Want the real video?</span>
-                        <p>Watch the app flow in motion, from opening the app to recording business activity.</p>
-                    </div>
-                    <a class="button button--dark" href="https://youtu.be/jPM62wEk1XE" target="_blank" rel="noopener">
-                        <i data-lucide="play"></i>
-                        <span class="roll-text"><span>Watch Demo</span><span aria-hidden="true">Watch Demo</span></span>
-                    </a>
+                    <p class="eyebrow">Screens from early testing</p>
+                    <h2>A day in the shop.</h2>
                 </div>
                 <div class="case-gallery">
                     <figure>
-                        <img src="../assets/Bekastok/BekaStok%20-%20marketing.png" alt="BekaStok marketing artwork" />
-                        <figcaption>Marketing screen</figcaption>
+                        <img loading="lazy" src="../assets/Bekastok/Dashboard_Part1.jpeg" alt="BekaStok · Owner dashboard" />
+                        <figcaption>Owner dashboard</figcaption>
                     </figure>
                     <figure>
-                        <img src="../assets/Bekastok/Splash%20Screen.jpeg" alt="BekaStok splash screen" />
-                        <figcaption>Splash screen</figcaption>
+                        <img loading="lazy" src="../assets/Bekastok/Add_Product_Page.jpeg" alt="BekaStok · Create a product" />
+                        <figcaption>Create a product</figcaption>
                     </figure>
                     <figure>
-                        <img src="../assets/Bekastok/Sign_In.jpeg" alt="BekaStok sign in screen" />
-                        <figcaption>Sign in</figcaption>
+                        <img loading="lazy" src="../assets/Bekastok/Add_Stock.jpeg" alt="BekaStok · Receive stock" />
+                        <figcaption>Receive stock</figcaption>
                     </figure>
                     <figure>
-                        <img src="../assets/Bekastok/Dashboard_Part1.jpeg" alt="BekaStok dashboard part one" />
-                        <figcaption>Dashboard part 1</figcaption>
+                        <img loading="lazy" src="../assets/Bekastok/Make_Sale.jpeg" alt="BekaStok · Record a sale" />
+                        <figcaption>Record a sale</figcaption>
                     </figure>
                     <figure>
-                        <img src="../assets/Bekastok/Dashboard_Part2.jpeg" alt="BekaStok dashboard part two" />
-                        <figcaption>Dashboard part 2</figcaption>
+                        <img loading="lazy" src="../assets/Bekastok/Restoke_List.jpeg" alt="BekaStok · Prepare a restock list" />
+                        <figcaption>Prepare a restock list</figcaption>
                     </figure>
                     <figure>
-                        <img src="../assets/Bekastok/Add_Product_Page.jpeg" alt="BekaStok add product screen" />
-                        <figcaption>Add product</figcaption>
+                        <img loading="lazy" src="../assets/Bekastok/Exp_Track.jpeg" alt="BekaStok · Track expiry dates" />
+                        <figcaption>Track expiry dates</figcaption>
                     </figure>
                     <figure>
-                        <img src="../assets/Bekastok/Add_Stock.jpeg" alt="BekaStok add stock screen" />
-                        <figcaption>Add stock</figcaption>
-                    </figure>
-                    <figure>
-                        <img src="../assets/Bekastok/Sales.jpeg" alt="BekaStok sales screen" />
-                        <figcaption>Sales</figcaption>
-                    </figure>
-                    <figure>
-                        <img src="../assets/Bekastok/Make_Sale.jpeg" alt="BekaStok make sale screen" />
-                        <figcaption>Make sale</figcaption>
-                    </figure>
-                    <figure>
-                        <img src="../assets/Bekastok/Restoke_List.jpeg" alt="BekaStok restock list screen" />
-                        <figcaption>Restock list</figcaption>
-                    </figure>
-                    <figure>
-                        <img src="../assets/Bekastok/Credit_Book1.jpeg" alt="BekaStok credit book summary screen" />
-                        <figcaption>Credit book 1</figcaption>
-                    </figure>
-                    <figure>
-                        <img src="../assets/Bekastok/Credit_Book2.jpeg" alt="BekaStok credit book detail screen" />
-                        <figcaption>Credit book 2</figcaption>
-                    </figure>
-                    <figure>
-                        <img src="../assets/Bekastok/Cash_Up.jpeg" alt="BekaStok cash up screen" />
+                        <img loading="lazy" src="../assets/Bekastok/Cash_Up.jpeg" alt="BekaStok · Cash up" />
                         <figcaption>Cash up</figcaption>
                     </figure>
                     <figure>
-                        <img src="../assets/Bekastok/Exp_Track.jpeg" alt="BekaStok expense tracking screen" />
-                        <figcaption>Expense tracking</figcaption>
-                    </figure>
-                    <figure>
-                        <img src="../assets/Bekastok/Reports.jpeg" alt="BekaStok reports screen" />
-                        <figcaption>Reports</figcaption>
-                    </figure>
-                    <figure>
-                        <img src="../assets/Bekastok/Sync_Page.jpeg" alt="BekaStok sync screen" />
-                        <figcaption>Sync page</figcaption>
+                        <img loading="lazy" src="../assets/Bekastok/Reports.jpeg" alt="BekaStok · Review reports" />
+                        <figcaption>Review reports</figcaption>
                     </figure>
                 </div>
-            </div>
-        </section>
-
-        <section class="case-section section-accent">
-            <div class="shell case-two-column">
-                <article class="case-panel">
-                    <span>My role</span>
-                    <h2>Sole Developer & Project Owner</h2>
-                    <p> As the project owner and sole developer, I planned, designed, and built BekaStok from
-                         the business problem to the working pilot version. My work included feature planning,
-                          user workflows, Flutter development, offline database design, Supabase setup, and
-                           pilot testing preparation.
-                    </p>
-                </article>
-                <article class="case-panel">
-                    <span>Current status</span>
-                    <h2>Pilot testing with a local shop.</h2>
-                    <p>
-                        The pilot focuses on ease of use, offline reliability, data entry flow, stock visibility, and
-                        whether the system fits the shop's normal way of working before wider release.
-                    </p>
-                </article>
             </div>
         </section>
 
         <section class="case-section section-dark">
             <div class="shell case-closing">
-                <p class="eyebrow">Next step</p>
-                <h2>Watch the demo or return to the project list.</h2>
+                <p class="eyebrow">BekaStok / Android</p>
+                <h2>Explore the sample shop.</h2>
                 <div class="case-actions">
-                    <a class="button button--light" href="https://youtu.be/jPM62wEk1XE" target="_blank" rel="noopener">
-                        <i data-lucide="play"></i>
-                        <span class="roll-text"><span>Watch Demo</span><span aria-hidden="true">Watch Demo</span></span>
-                    </a>
-                    <a class="button" href="../SamChoenyane.html#work">
-                        <i data-lucide="arrow-left"></i>
-                        <span class="roll-text"><span>Back to Projects</span><span aria-hidden="true">Back to Projects</span></span>
-                    </a>
+                    <a class="button button--light" href="#android-demo">Try the demo ↑</a>
+                    <a class="button button--ghost" href="../SamChoenyane.html#work">Back to projects</a>
                 </div>
             </div>
         </section>
